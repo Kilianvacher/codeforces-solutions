@@ -19,7 +19,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Information | Details |
 |---|---|
-| Problems solved | **6** |
+| Problems solved | **7** |
 | Language | C++ |
 | Platform | Codeforces |
 | Started | December 2026 |
@@ -29,7 +29,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Rating | Solved | Distribution |
 |---:|---:|---|
-| 800 | 6 | ████████████████████ |
+| 800 | 7 | ████████████████████ |
 
 ## 🎯 Learning Roadmap
 
@@ -48,6 +48,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 |---|---:|---|---|
 | [1030A - In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 800 | [C++](0800/1030A-In-Search-of-an-Easy-Problem.cpp) | ✅ AC |
 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | 800 | [C++](0800/231A-Team.cpp) | ✅ AC |
+| [266A - Stones on the Table](https://codeforces.com/problemset/problem/266/A) | 800 | [C++](0800/266A-Stones-on-the-Table.cpp) | ✅ AC |
 | [282A - Bit](https://codeforces.com/problemset/problem/282/A) | 800 | [C++](0800/282A-Bit.cpp) | ✅ AC |
 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [C++](0800/4A-Watermelon.cpp) | ✅ AC |
 | [546A - Soldier and Bananas](https://codeforces.com/problemset/problem/546/A) | 800 | [C++](0800/546A-Soldier-and-Bananas.cpp) | ✅ AC |
