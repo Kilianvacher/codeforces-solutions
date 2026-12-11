@@ -19,7 +19,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Information | Details |
 |---|---|
-| Problems solved | **2** |
+| Problems solved | **3** |
 | Language | C++ |
 | Platform | Codeforces |
 | Started | December 2026 |
@@ -29,7 +29,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Rating | Solved | Distribution |
 |---:|---:|---|
-| 800 | 2 | ████████████████████ |
+| 800 | 3 | ████████████████████ |
 
 ## 🎯 Learning Roadmap
 
@@ -46,6 +46,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Problem | Rating | Solution | Status |
 |---|---:|---|---|
+| [282A - Bit](https://codeforces.com/problemset/problem/282/A) | 800 | [C++](0800/282A-Bit.cpp) | ✅ AC |
 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [C++](0800/4A-Watermelon.cpp) | ✅ AC |
 | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | 800 | [C++](0800/71A-Way-Too-Long-Words.cpp) | ✅ AC |
 
