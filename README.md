@@ -19,11 +19,17 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Information | Details |
 |---|---|
-| Problems solved | 0 |
+| Problems solved | **1** |
 | Language | C++ |
 | Platform | Codeforces |
 | Started | December 2026 |
 | Main goal | SBC 2027 |
+
+### Difficulty Distribution
+
+| Rating | Solved | Distribution |
+|---:|---:|---|
+| 800 | 1 | ████████████████████ |
 
 ## 🎯 Learning Roadmap
 
@@ -40,6 +46,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Problem | Rating | Solution | Status |
 |---|---:|---|---|
+| [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [C++](0800/4A-Watermelon.cpp) | ✅ AC |
 
 ## 🔗 Resources
 
