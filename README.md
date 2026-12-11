@@ -1,2 +1,55 @@
-# codeforces-solutions
-Competitive programming solutions from Codeforces in C++.
+# 🚀 Codeforces Solutions
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-17-00599C?style=for-the-badge&logo=cplusplus" />
+  <img src="https://img.shields.io/badge/Codeforces-Platform-1F8ACB?style=for-the-badge&logo=codeforces" />
+  <img src="https://img.shields.io/badge/Status-Accepted-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Goal-SBC%202027-orange?style=for-the-badge" />
+</p>
+
+## 📖 About
+
+This repository contains my accepted solutions to Codeforces problems,
+written in C++, as part of my competitive programming journey.
+
+My main goal is to improve my problem-solving skills, master algorithms
+and data structures, and prepare for the Brazilian Programming Contest (SBC 2027).
+
+## 📊 Progress
+
+| Information | Details |
+|---|---|
+| Problems solved | 0 |
+| Language | C++ |
+| Platform | Codeforces |
+| Started | December 2026 |
+| Main goal | SBC 2027 |
+
+## 🎯 Learning Roadmap
+
+- [ ] C++ Fundamentals
+- [ ] Implementation and Mathematics
+- [ ] Data Structures
+- [ ] Sorting and Searching
+- [ ] Greedy Algorithms
+- [ ] Graph Theory
+- [ ] Dynamic Programming
+- [ ] Brazilian Programming Contest 2027
+
+## 📂 Solutions
+
+| Problem | Rating | Solution | Status |
+|---|---:|---|---|
+
+## 🔗 Resources
+
+- [Codeforces](https://codeforces.com/)
+- [Problemset](https://codeforces.com/problemset)
+- [C++ Reference](https://en.cppreference.com/)
+
+---
+
+<p align="center">
+  Developed by Kilian Vacher<br>
+  One problem at a time.
+</p>
