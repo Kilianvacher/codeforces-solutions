@@ -19,7 +19,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Information | Details |
 |---|---|
-| Problems solved | **5** |
+| Problems solved | **6** |
 | Language | C++ |
 | Platform | Codeforces |
 | Started | December 2026 |
@@ -29,7 +29,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 
 | Rating | Solved | Distribution |
 |---:|---:|---|
-| 800 | 5 | ████████████████████ |
+| 800 | 6 | ████████████████████ |
 
 ## 🎯 Learning Roadmap
 
@@ -50,6 +50,7 @@ and data structures, and prepare for the Brazilian Programming Contest (SBC 2027
 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | 800 | [C++](0800/231A-Team.cpp) | ✅ AC |
 | [282A - Bit](https://codeforces.com/problemset/problem/282/A) | 800 | [C++](0800/282A-Bit.cpp) | ✅ AC |
 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [C++](0800/4A-Watermelon.cpp) | ✅ AC |
+| [546A - Soldier and Bananas](https://codeforces.com/problemset/problem/546/A) | 800 | [C++](0800/546A-Soldier-and-Bananas.cpp) | ✅ AC |
 | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | 800 | [C++](0800/71A-Way-Too-Long-Words.cpp) | ✅ AC |
 
 ## 🔗 Resources
